@@ -3,6 +3,7 @@
 ### Installation
 
 Clone the project from github, cd to the Android folder, and open in Android Studio
+
 Project consists of two modules:
 
 `starter-kit` - library module that show sample implementation of Login Plugin based on Content Access Manager framework
