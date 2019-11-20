@@ -2,7 +2,7 @@
 
 ### Installation
 
-Clone the project from github, cd to the Android folder, and open in Android Studio
+Clone the project from github, cd to the Android folder, and open in Android Studio.
 
 Project consists of two modules:
 
