@@ -22,7 +22,8 @@ Following code demonstrates mock implementation of `ICamContract`: [MockCamContr
 
 After creation of `ICamContract` implementation you can start CAM flow using following call: `ContentAccessManager.onProcessStarted(camContract, context)`
 
-[SampleLoginPlugin](https://github.com/applicaster/Zapp-Login-Plugin-Starter/blob/master/Android/starter-kit/src/main/java/com/applicaster/cam/starterkit/SampleLoginPlugin.kt) is a sample of  Applicaster login plugin which is added as plugin screen and hook screen. Instance of this class will be created and called by the Applicaster SDK. Implemented behaviour is just sample of CAM usage, inheritance and interfaces can be modified or removed.
+[SampleLoginPlugin](https://github.com/applicaster/Zapp-Login-Plugin-Starter/blob/master/Android/starter-kit/src/main/java/com/applicaster/cam/starterkit/SampleLoginPlugin.kt) is a sample of  Applicaster login plugin which is added as plugin screen and hook screen. Instance of this class will be created and called by the Applicaster SDK.  Generally this class is entry-point to Login plugin and communication bridge between Applicaster SDK and login plugin.
+Implemented behaviour is just sample of CAM usage, inheritance and interfaces can be modified or removed. 
 
 [ContentAccessService](https://github.com/applicaster/Zapp-Login-Plugin-Starter/blob/master/Android/starter-kit/src/main/java/com/applicaster/cam/starterkit/ContentAccessService.kt) is a sample class that is responsive for communication between login plugin (such as `SampleLoginPlugin`) and `ICamContract`.
 
