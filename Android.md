@@ -18,7 +18,7 @@ For more detailed info see [MainActivity code](https://github.com/applicaster/Za
 
 To enable Content Access Manager communication you should implement `ICamContract` interface and provide implementation for all methods.
 
-Following code demonstrates mock implementation of `ICamContract`: [MockCamContract](https://github.com/applicaster/Zapp-Login-Plugin-Starter/blob/master/Android/starter-kit/src/main/java/com/applicaster/cam/starterkit/cam/MockCamContract.kt)
+ [MockCamContract](https://github.com/applicaster/Zapp-Login-Plugin-Starter/blob/master/Android/starter-kit/src/main/java/com/applicaster/cam/starterkit/cam/MockCamContract.kt) demonstrates mock implementation of `ICamContract`.
 
 After creation of `ICamContract` implementation you can start CAM flow using following call: `ContentAccessManager.onProcessStarted(camContract, context)`
 
